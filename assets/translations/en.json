@@ -1,0 +1,36 @@
+{
+  "products": "Products",
+  "home": "Home",
+  "settings": "Settings",
+  "logout": "Logout",
+  "arabic": "Arabic",
+  "english": "English",
+
+  "no_products_found": "No products found",
+
+  "description": "Description",
+  "no_description": "No description available.",
+  "add_to_cart": "Add to Cart",
+  "added_to_cart": "Added to cart",
+
+  "welcome_back": "Welcome Back",
+  "login_continue": "Login to continue",
+  "username": "Username",
+  "password": "Password",
+  "login": "Login",
+  "invalid_credentials": "Invalid username or password",
+  "try_again": "Try Again",
+
+  "cart_review": "Cart Review",
+  "cart_empty": "Your cart is empty",
+  "qty": "Qty",
+  "total": "Total",
+  "checkout": "Checkout",
+  "proceed_checkout": "Proceed to Checkout",
+
+  "user_not_logged": "User not logged in",
+  "no_name": "No Name",
+  "no_email": "No Email",
+  "unknown": "Unknown",
+  "gender": "Gender"
+}

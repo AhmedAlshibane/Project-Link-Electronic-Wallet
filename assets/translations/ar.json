@@ -1,0 +1,36 @@
+{
+  "products": "المنتجات",
+  "home": "الرئيسية",
+  "settings": "الإعدادات",
+  "logout": "تسجيل الخروج",
+  "arabic": "العربية",
+  "english": "الإنجليزية",
+
+  "no_products_found": "لا توجد منتجات",
+
+  "description": "الوصف",
+  "no_description": "لا يوجد وصف متاح",
+  "add_to_cart": "إضافة إلى السلة",
+  "added_to_cart": "تمت الإضافة إلى السلة",
+
+  "welcome_back": "مرحباً بعودتك",
+  "login_continue": "سجل الدخول للمتابعة",
+  "username": "اسم المستخدم",
+  "password": "كلمة المرور",
+  "login": "تسجيل الدخول",
+  "invalid_credentials": "اسم المستخدم أو كلمة المرور غير صحيحة",
+  "try_again": "حاول مرة أخرى",
+
+  "cart_review": "مراجعة السلة",
+  "cart_empty": "السلة فارغة",
+  "qty": "الكمية",
+  "total": "الإجمالي",
+  "checkout": "إتمام الشراء",
+  "proceed_checkout": "المتابعة للدفع",
+
+  "user_not_logged": "المستخدم غير مسجل الدخول",
+  "no_name": "لا يوجد اسم",
+  "no_email": "لا يوجد بريد",
+  "unknown": "غير معروف",
+  "gender": "الجنس"
+}
