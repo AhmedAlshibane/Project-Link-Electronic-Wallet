@@ -1,16 +1,34 @@
-# my_flutter_app
+# Electronic Wallet Integration
 
-A new Flutter project.
+Flutter application project exploring electronic wallet integration alongside a shopping flow.
 
-## Getting Started
+## Source-backed overview
 
-This project is a starting point for a Flutter application.
+The application entry point registers authentication, product, cart and wallet Cubits. It defines login, registration, profile, product and product-detail routes, and configures Arabic and English localization.
 
-A few resources to get you started if this is your first Flutter project:
+## Technology
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+- Flutter / Dart (SDK constraint ^3.10.7)
+- flutter_bloc for state management
+- easy_localization for Arabic and English
+- GetStorage initialization
+- Dio, HTTP and SQLite dependencies declared in pubspec.yaml
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Getting started
+
+With a compatible Flutter SDK installed:
+
+```sh
+flutter pub get
+flutter analyze
+flutter test
+flutter run
+```
+
+External service configuration may be required. These commands are suggested setup and verification steps, not a claim of successful execution.
+
+## Status
+
+Portfolio project. The entry point and dependency manifest have been reviewed; live wallet settlement, provider authorization, security and production readiness have not been verified. Do not use real payment credentials or customer data for demonstration.
+
+[Developer portfolio](https://github.com/AhmedAlshibane)
